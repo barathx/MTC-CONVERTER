@@ -1,0 +1,13 @@
+# Material Test Certificate
+Material: AISI 304
+Heat Number: H12345
+Chemical Composition:
+C: 0.05
+Mn: 1.80
+Si: 0.50
+P: 0.035
+S: 0.015
+Mechanical Properties:
+Yield Strength: 245 MPa
+Tensile Strength: 560 MPa
+Elongation: 45%
